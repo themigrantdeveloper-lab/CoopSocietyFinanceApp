@@ -1,0 +1,12 @@
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\bin\Debug\CorpSctyApp.Domain.dll.config
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\bin\Debug\CorpSctyApp.Domain.dll
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\bin\Debug\CorpSctyApp.Domain.pdb
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\bin\Debug\Domain.SeedWork.dll
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\bin\Debug\EntityFramework.dll
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\bin\Debug\Newtonsoft.Json.dll
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\bin\Debug\EntityFramework.xml
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\obj\Debug\CorpSctyApp.Domain.csprojResolveAssemblyReference.cache
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\obj\Debug\CorpSctyApp.Domain.dll
+C:\Users\HP\Documents\Visual Studio 2013\Projects\CorpSctyApp\CorpSctyApp.Domain\obj\Debug\CorpSctyApp.Domain.pdb
